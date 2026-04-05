@@ -16,7 +16,7 @@ This is a Spring Boot backend project to manage student data (add, update, delet
 * Java
 * Spring Boot
 * Maven
-* MySQL (if used)
+* Postgresql
 
 ## ▶️ How to Run
 
