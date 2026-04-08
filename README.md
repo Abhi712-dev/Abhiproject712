@@ -36,8 +36,9 @@ This is a Spring Boot backend project to manage student data (add, update, delet
 
 Abhi
 
+<img width="1919" height="903" alt="Screenshot 2026-04-08 220512" src="https://github.com/user-attachments/assets/a24ae605-148d-4f22-ab91-9de801a00f2f" />
 
-<img width="1919" height="903" alt="Screenshot 2026-04-05 154928" src="https://github.com/user-attachments/assets/7fcc158d-20a0-4350-a2ea-6c1526bb20a0" />
-<img width="1919" height="903" alt="Screenshot 2026-04-05 154949" src="https://github.com/user-attachments/assets/b6e34a21-7af3-496b-b0e2-ebffea4f523d" />
-<img width="1916" height="905" alt="Screenshot 2026-04-05 155002" src="https://github.com/user-attachments/assets/f5a50c9b-9ae8-4462-bf73-daea5396e4c3" />
+<img width="1919" height="904" alt="image" src="https://github.com/user-attachments/assets/b28c8c28-72f7-4bba-a23a-2ac629a0019f" />
+<img width="1919" height="904" alt="image" src="https://github.com/user-attachments/assets/1e09148b-23be-46ec-99b2-cd8c49abede6" />
+
 
